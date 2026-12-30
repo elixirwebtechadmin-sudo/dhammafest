@@ -1,0 +1,11 @@
+# For hosts where the domain points at the project folder rather than /public.
+# Everything is served from /public, so app/, system/ and writable/ stay private.
+Options -Indexes
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	RewriteCond %{REQUEST_URI} !/public/
+	RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+	Require all denied
+</IfModule>

@@ -1,0 +1,13 @@
+{
+    "name": "elixirwebtech/dhammafest",
+    "description": "Website, admin panel and page builder for Dhamma Foundation Educational and Social Welfare Trust. CodeIgniter 4.7.7 is bundled in system/.",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ext-intl": "*",
+        "ext-mbstring": "*",
+        "ext-dom": "*",
+        "ext-gd": "*",
+        "ext-fileinfo": "*"
+    }
+}

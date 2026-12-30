@@ -1,0 +1,15 @@
+.top,.foot,.skip{pointer-events:none;opacity:.55}
+.bb{position:relative;min-height:40px}
+.bb::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:4}
+.bb:hover::after{box-shadow:inset 0 0 0 2px #f5b921}.bb.on::after{box-shadow:inset 0 0 0 4px #f5b921}
+.bb.off>.bb-in{opacity:.35}
+.bb-bar{position:absolute;top:0;right:0;z-index:6;display:none;background:#1b2a2d;color:#fff;font:600 15px/1 Mukta,sans-serif}
+.bb:hover>.bb-bar,.bb.on>.bb-bar,.bb:focus-within>.bb-bar{display:flex}
+.bb-bar span{padding:9px 10px;cursor:grab}.bb-bar button{font:inherit;color:#fff;background:none;border:0;border-left:1px solid #54666a;padding:9px 10px;cursor:pointer}.bb-bar button:hover{background:#0c6b70}
+[data-edit]{cursor:text;min-width:2em}[data-edit]:hover{outline:2px dashed #f5b921;outline-offset:4px}[data-edit]:focus{outline:3px solid #f5b921;outline-offset:4px;box-shadow:none}
+[data-edit]:empty::before{content:'Click to write';opacity:.5}
+.btn[data-edit]:empty::before{content:'Button'}
+.drop-line{height:0;position:relative;z-index:8}.drop-line::before{content:'Drop here';position:absolute;inset:-14px 0 auto;height:28px;background:#f5b921;color:#1b2a2d;font:700 16px/28px Mukta,sans-serif;text-align:center}
+.drag iframe,.drag .bb-in{pointer-events:none}
+.bb iframe{pointer-events:none}
+.empty-page{padding:6rem 2rem;text-align:center;font-size:1.3rem;border:3px dashed #8fa19f;margin:2rem}

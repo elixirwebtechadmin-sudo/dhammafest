@@ -1,0 +1,4 @@
+<?php $file = media_url($entry['file'] ?? ''); ?>
+<section class="page-title"><div class="wrap"><div><h1>Annual report <?= esc($entry['title']) ?></h1><p class="lead"><?= esc($entry['summary'] ?? '') ?></p><?php if ($file): ?><div class="btns"><a class="btn btn-solid" href="<?= esc($file, 'attr') ?>" download>Download the report (PDF)</a></div><?php endif ?></div><?= motif('books') ?></div></section>
+<section class="sec sec-plain"><div class="wrap split"><h2>The year in figures</h2><?= view('site/ledger', ['rows' => $entry['figures'] ?? []], ['saveData' => false, 'debug' => false]) ?></div></section>
+<?php if ($entry['body'] ?? ''): ?><section class="sec sec-tint"><div class="wrap split"><h2>About the year</h2><div class="prose"><?= rich($entry['body']) ?></div></div></section><?php endif ?>
